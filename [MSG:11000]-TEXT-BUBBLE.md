@@ -41,6 +41,6 @@
 
 ### Action List
 
-| Name | Explanation | example |
+| Name | Explanation | Example |
 | - | - | - |
 | open_url | open url via system default browser | "open_url http://google.com" | 
