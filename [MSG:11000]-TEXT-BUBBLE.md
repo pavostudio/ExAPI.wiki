@@ -25,7 +25,7 @@
 
 | Name | Type | Explanation | 
 | - | :-: | - | 
-| id | int | model index| 
+| id | int | model index, range is 0-4 | 
 | text | string | text to show | 
 | choices | array | choice buttons |
 | bubbleColor | int | bubble color, RGB Integer (e.g. 0xFFFFFF)|
