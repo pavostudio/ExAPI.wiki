@@ -12,7 +12,8 @@
     ],
     "bubbleColor": 65280,
     "textColor": 16711680,
-    "duration": 3000
+    "duration": 3000,
+    "textWidth": 300
   }
 }
 ```
@@ -26,6 +27,7 @@
 | choices | array | choice buttons |
 | bubbleColor | int | bubble color, RGB Integer (e.g. 0xFFFFFF)|
 | textColor | int | text color, RGB Integer (e.g. 0xFFFFFF) |
+| textWidth | int | width of text |
 | duration | int | duration of showing, value is millisecond.<br>if set to -1, the bubble will not disappear automatically |
 
 
