@@ -12,8 +12,8 @@
     ],
     "bubbleColor": 65280,
     "textColor": 16711680,
-    "duration": 3000,
-    "textWidth": 300
+    "textWidth": 300,
+    "duration": 3000
   }
 }
 ```
