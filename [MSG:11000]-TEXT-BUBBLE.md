@@ -2,18 +2,13 @@
 ```
 {
   "msg": 11000,
+  "id": 1,
   "data": {
     "id": 0,
     "text": "Hello this is control panel.",
     "choices": [
-      {
-        "text": "Open Baidu",
-        "action": "open_url http://baidu.com"
-      },
-      {
-        "text": "Open Google",
-        "action": "open_url http://google.com"
-      }
+      "Open Baidu",
+      "Open Google"
     ],
     "bubbleColor": 65280,
     "textColor": 16711680,
@@ -21,6 +16,7 @@
   }
 }
 ```
+
 ### Structure
 
 | Name | Type | Explanation | 
@@ -32,15 +28,12 @@
 | textColor | int | text color, RGB Integer (e.g. 0xFFFFFF) |
 | duration | int | duration of showing, value is millisecond.<br>if set to -1, the bubble will not disappear automatically |
 
-### Choices Structure
 
-| Name | Type | Explanation | 
-| - | :-: | - | 
-| text | string | choice text | 
-| action | string | see action list below |
-
-### Action List
-
-| Name | Explanation | Example |
-| - | - | - |
-| open_url | open url via system default browser | "open_url http://google.com" | 
+### Response
+```
+{
+  "msg": 11000,
+  "id": 1,
+  "data": 0 //clicked button index
+}
+```
