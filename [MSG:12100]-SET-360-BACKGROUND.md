@@ -1,7 +1,7 @@
 ### Json Example
 ```
 {
-  "msg": 12000,
+  "msg": 12100,
   "msgId": 1,
   "data": "D:\Wallpaper\360background.png"
 }
