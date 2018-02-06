@@ -2,7 +2,7 @@
 ```
 {
   "msg": 11000,
-  "id": 1,
+  "msgId": 1,
   "data": {
     "id": 0,
     "text": "Hello this is control panel.",
@@ -33,7 +33,7 @@
 ```
 {
   "msg": 11000,
-  "id": 1,
+  "msgId": 1,
   "data": 0 //clicked button index
 }
 ```
