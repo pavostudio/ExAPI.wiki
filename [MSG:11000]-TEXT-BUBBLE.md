@@ -26,7 +26,7 @@
 | Name | Type | Explanation | 
 | - | :-: | - | 
 | id | int | model index, range is 0-4 | 
-| text | string | text to show | 
+| text | string | text to show<br>supported tags: [Rich Text](https://docs.unity3d.com/Manual/StyledText.html) | 
 | choices | array | choice buttons |
 | bubbleColor | int | bubble color, RGB Integer (e.g. 0xFFFFFF)|
 | textColor | int | text color, RGB Integer (e.g. 0xFFFFFF) |
