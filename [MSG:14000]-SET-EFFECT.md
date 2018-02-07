@@ -1,4 +1,10 @@
-### Json Example
+### Description / 描述
+```
+Set the effect and remove other effects
+设置特效并移除其他特效
+```
+
+### Example / 示例
 ```
 {
   "msg": 14000,
@@ -11,7 +17,7 @@
 | - | :-: | - | 
 | data | int| effect id, see ID List below <br>特效ID， 详见ID列表 | 
 
-### ID List
+### ID List / ID列表
 
 | ID | Explanation | 
 | - | - | 
