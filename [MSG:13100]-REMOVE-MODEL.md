@@ -1,4 +1,11 @@
-### Json Example
+### Description / 描述
+```
+Remove model
+
+移除模型
+```
+
+### Example / 示例
 ```
 {
   "msg": 13100,
