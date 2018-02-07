@@ -1,4 +1,4 @@
-### Interface / 接口
+### WebSocket Interface / WebSocket接口
 ```
 ws://127.0.0.1:10086/api
 ```
