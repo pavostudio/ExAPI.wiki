@@ -1,4 +1,11 @@
-### Json Example
+### Description / 描述
+```
+Show text bubble with specific model
+
+指定的模型显示文本气泡
+```
+
+### Example / 示例
 ```
 {
   "msg": 11000,
@@ -29,7 +36,7 @@
 | duration | int | duration of showing, value is millisecond.<br>if set to -1, the bubble will not disappear automatically <br>显示时长，单位为毫秒<br>若设置为-1，气泡将不会自动消失|
 
 
-### Response
+### Response / 回应
 ```
 {
   "msg": 11000,
