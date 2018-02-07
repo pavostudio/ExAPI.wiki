@@ -1,4 +1,11 @@
-### Json Example
+### Description / 描述
+```
+Set normal background
+
+设置普通背景
+```
+
+### Example / 示例
 ```
 {
   "msg": 12000,
