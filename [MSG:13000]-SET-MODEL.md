@@ -17,5 +17,4 @@
 
 ### Notes
 
-This API supports json model only.
-此API仅支持json模型
+This API supports json model only.<br>此API仅支持json模型
