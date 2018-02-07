@@ -20,7 +20,7 @@
 
 | Name | Type | Explanation | 
 | - | :-: | - | 
-| id | int | model index, range is 0-4<br>模型序号，范围0-4 | 
+| id | int | index of model, range is 0-4<br>模型序号，范围0-4 | 
 | text | string | text to show<br>supported tags: [Rich Text](https://docs.unity3d.com/Manual/StyledText.html)<br>要显示的文本 | 
 | choices | array | choice buttons<br>按钮选项 |
 | bubbleColor | int | bubble color, RGB Integer (e.g. 0xFFFFFF)<br>气泡颜色，RGB整形值|
