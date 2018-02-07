@@ -1,4 +1,11 @@
-### Json Example
+### Description / 描述
+```
+Set 360 background
+
+设置全景背景
+```
+
+### Example / 示例
 ```
 {
   "msg": 12100,
