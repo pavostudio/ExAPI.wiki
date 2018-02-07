@@ -1,10 +1,10 @@
-### INTERFACE / 接口
+### Interface / 接口
 ```
 ws://127.0.0.1:10086/api
 ```
 
 
-### JSON STRUCTURE / JSON结构
+### Json Structure / JSON结构
 ```
 {
   "msg": 10000,
@@ -20,7 +20,7 @@ ws://127.0.0.1:10086/api
 | data | object | object data<br>数据对象 |
 
 
-### API LIST / API列表
+### API List / API列表
 * [[MSG:11000] Text Bubble / 文本气泡](https://github.com/pavostudio/ExAPI/wiki/%5BMSG:11000%5D-TEXT-BUBBLE)
 * [[MSG:12000] Set Background / 设置背景](https://github.com/pavostudio/ExAPI/wiki/%5BMSG:12000%5DSET-BACKGROUND)
 * [[MSG:12100] Set 360 Background / 设置全景背景](https://github.com/pavostudio/ExAPI/wiki/%5BMSG:12100%5D-SET-360-BACKGROUND)
