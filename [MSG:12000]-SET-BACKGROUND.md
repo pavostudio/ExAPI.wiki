@@ -7,13 +7,11 @@
 }
 ```
 
-### Structure
-
 | Name | Type | Explanation | 
 | - | :-: | - | 
-| data | string | path of background file | 
+| data | string | path of background file<br>背景文件路径 | 
 
-### Supported Formats
+### Supported Formats / 支持的格式
 
 | Type | Formats | 
 | - | - | 
